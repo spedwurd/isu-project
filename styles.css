@@ -1,0 +1,32 @@
+@font-face {
+    font-family: 'Alpina GT';
+    src: url("assets/GT-Alpina/GT-Alpina-Condensed-Regular-Trial.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    font-family: 'Alpina GT';
+    color: cornsilk;
+    margin-left: 0.5%;
+}
+
+body {
+    display: flex;
+    flex-direction: row;
+    background-color: #141414;
+}
+
+.main-container {
+    width: 40%;
+    height: 100%;
+    align-items: center;
+}
+
+.info-container {
+    width:60%;
+    height:100%;
+    align-items:center;
+    display:none;
+    padding-right: 1%;
+}
