@@ -9,24 +9,241 @@
     font-family: 'Alpina GT';
     color: cornsilk;
     margin-left: 0.5%;
+    margin-right: 0.5%;
 }
 
 body {
     display: flex;
     flex-direction: row;
+    align-items: flex-start;
     background-color: #141414;
+    min-height: 100vh;
+}
+
+.left-column {
+    display: flex;
+    flex-direction: column;
+    width: 75%;
+    border-right: 1px solid white;
+    min-height: 100vh;
 }
 
 .main-container {
     width: 40%;
-    height: 100%;
+    padding: 1rem 0 3rem;
+}
+
+.main-container h1 {
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    opacity: 0.5;
+    margin: 0 0 2rem;
+    font-weight: normal;
+}
+
+.main-container h2 {
+    font-size: 3.8rem;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    margin: 0 0 1.25rem;
+    font-weight: normal;
+}
+
+.main-container h3 {
+    font-size: 0.95rem;
+    font-style: italic;
+    font-weight: normal;
+    line-height: 1.65;
+    opacity: 0.6;
+    margin: 0 0 2.5rem;
+}
+
+.main-container h4 {
+    display: inline-block;
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    text-transform: lowercase;
+    margin-right: 1.75rem;
+}
+
+.main-container h4 a {
+    text-decoration: none;
+    opacity: 0.65;
+    transition: opacity 0.2s ease;
+}
+
+.main-container h4 a:hover {
+    opacity: 1;
+}
+
+.top-section {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    border-bottom: 1px solid white;
+}
+
+.music-player {
+    width: 22%;
+    padding: 1rem 0 3rem 3rem;
+    border-left: 1px solid rgba(255, 248, 220, 0.12);
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.player-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    opacity: 0.5;
+    margin: 0 0 1rem;
+}
+
+#playlist {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#playlist li {
+    display: flex;
+    flex-direction: column;
+    padding: 0.6rem 0;
+    border-top: 1px solid rgba(255, 248, 220, 0.1);
+    cursor: pointer;
+    opacity: 0.45;
+    transition: opacity 0.2s ease;
+    margin: 0;
+}
+
+#playlist li:last-child {
+    border-bottom: 1px solid rgba(255, 248, 220, 0.1);
+}
+
+#playlist li:hover {
+    opacity: 0.8;
+}
+
+#playlist li.active {
+    opacity: 1;
+}
+
+.t-name {
+    font-size: 0.82rem;
+    margin: 0;
+}
+
+.t-artist {
+    font-size: 0.68rem;
+    opacity: 0.55;
+    margin: 0.1rem 0 0;
+}
+
+.player-footer {
+    margin-top: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.now-playing {
+    display: flex;
+    flex-direction: column;
+}
+
+#now-title {
+    font-size: 0.82rem;
+    margin: 0;
+}
+
+#now-artist {
+    font-size: 0.68rem;
+    opacity: 0.55;
+    margin: 0.1rem 0 0;
+}
+
+.player-controls {
+    display: flex;
+    gap: 1rem;
     align-items: center;
+    margin-top: 0.4rem;
+}
+
+.player-controls button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.75rem;
+    padding: 0;
+    margin: 0;
+    opacity: 0.55;
+    transition: opacity 0.2s ease;
+}
+
+.player-controls button:hover {
+    opacity: 1;
 }
 
 .info-container {
-    width:60%;
-    height:100%;
-    align-items:center;
-    display:none;
-    padding-right: 1%;
+    width: 100%;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    padding-bottom: 3rem;
+}
+
+.right-column {
+    flex: 1;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.carousel-track {
+    display: flex;
+    flex-direction: column;
+    animation: scrollDown 16s linear infinite;
+}
+
+@keyframes scrollDown {
+    from { transform: translateY(-50%); }
+    to   { transform: translateY(0%); }
+}
+
+.carousel-item {
+    padding: 2rem 1.5rem 0;
+}
+
+.carousel-item img {
+    width: 100%;
+    display: block;
+}
+
+.carousel-item p {
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+    opacity: 0.45;
+    margin: 0.4rem 0 0;
+    font-style: italic;
+}
+
+h4 {
+    padding: 0px;
+    margin: 0px;
+}
+
+
+.solid {
+    width: 75%;
+    border-top: 1px white solid;
+    margin-top: 3px;
+}
+
+.vertical {
+    height: 100%;
+    width: 1%;
+    border-right: 1px white solid;
 }
