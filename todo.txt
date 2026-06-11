@@ -1,0 +1,4 @@
+- add sources for images
+- add more images
+- add more music + infinite scroll on playlist
+- add a extra box for layout either explaining music choices or adding a cool game where you increasingly explore ur boundaries
